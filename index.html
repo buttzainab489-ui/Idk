@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <meta charset="UTF-8"/>
+ <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <style>
+        body {
+        min-height: 67vh;
+        display: flex;
+        justify-content: center;
+            background-color: black;
+            items-align: center;
+            text-align: center;
+            font-family: sans-serif;
+        }
+         .card {
+             background-color:#1e1e1e;
+             padding: 25px;
+             margin: 60px auto;
+             border-radius: 15px;
+             width: 360px;
+             height: 510px;
+         }
+          input {
+              padding: 10px;
+              border: none;
+              margin: 0 auto 12px auto;
+              width: 200px;
+              border-radius: 8px;
+              height: 30px;
+              display: block;
+              border: none;
+          }
+           .row-2 {
+               display: grid;
+               grid-template-columns: 1fr 1fr;
+               gap: 10px;
+               margin-bottom: 12px;
+           }
+           .row-2 input {
+               width: 100%;
+               box-sizing: border-box;
+               margin-bottom: 0px;
+           }
+          button {
+              width: 100px;
+              padding: 10px;
+              background-color:#00fb8;
+              color: black;
+              border: none;
+              border-radius: 8px;
+              font-weight: bold;
+              transition: 3.0s;
+              height: 39px;
+              margin: 14px;
+            }
+          button:hover {
+              background-color: gray;
+              color: white;
+          }
+          p {
+              color: white;
+          }
+</style>
+</head>
+<body>
+    <div class="card">        
+       <h2 style="color:white;">register to continue</h2> <hr>
+       
+       <h2 style="color: white;">create your account</h2>
+       
+       <form action="welcome.html"><br>
+       
+        <div class="row-2">
+            
+        <div> 
+        <p>enter your first name</p>
+        <input type="text" placeholder="enter first name" required>
+        </div>
+        
+        <div>
+        <p>enter your last name</p>
+        <input type="text" placeholder="enter last name" required>
+        </div>
+        
+        <div>
+        <p>enter your number</p>
+        <input type="number" placeholder="enter number" required>
+        </div>
+        
+        <div>
+        <p>enter your email</p>
+        <input type="email" placeholder="enter email" required>
+        </div>
+        
+        <div>
+        <p>enter your password</p>
+        <input type="password" placeholder="enter password" required>
+        </div>
+        
+        <div>
+        <p>confirm password</p>
+        <input type="password" placeholder="confirm password" required>
+        </div>
+        </div>
+        
+        <button type="submit">submit</button>
+    </form>  
+</body>  
+</html>
